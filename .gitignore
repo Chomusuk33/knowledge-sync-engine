@@ -1,27 +1,44 @@
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
+*$py.class
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
+env/
 
-# Environment variables
+# Environment variables & secrets
 .env
 .env.*
-
-# Allow sample environment file
 !.env.sample
 
-# IDE
-.vscode/
-.idea/
+# Generated scraper data
+/data/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
 
 # Logs
 logs/
 *.log
 
-# OS
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
