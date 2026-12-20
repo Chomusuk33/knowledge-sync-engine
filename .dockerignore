@@ -1,0 +1,12 @@
+# Only the runtime sources and dependency list belong in the build context.
+**
+!Dockerfile
+!.dockerignore
+!requirements.txt
+!main.py
+!assistant/
+assistant/**
+!assistant/*.py
+!scraper/
+scraper/**
+!scraper/*.py
