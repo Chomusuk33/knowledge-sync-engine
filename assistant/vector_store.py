@@ -12,15 +12,19 @@ EMBEDDING_MODEL = "models/gemini-embedding-2"
 
 
 def get_client():
-    """Create a Gemini API client."""
+    """Create a Gemini API client from environment variables."""
 
-    api_key = os.getenv("GEMINI_API_KEY")
+    api_key = (
+        os.getenv("GEMINI_API_KEY", "").strip()
+        or os.getenv("API_KEY", "").strip()
+    )
 
     if not api_key:
-        raise ValueError("GEMINI_API_KEY is missing!")
+        raise ValueError(
+            "GEMINI_API_KEY or API_KEY is missing!"
+        )
 
     return genai.Client(api_key=api_key)
-
 
 def create_store(client):
     """Create a Gemini File Search Store."""
