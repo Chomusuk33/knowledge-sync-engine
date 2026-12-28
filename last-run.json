@@ -2,7 +2,7 @@
   "mode": "APPLY",
   "status": "SUCCESS",
   "exit_code": 0,
-  "started_utc": "2026-12-27T07:09:31.091221+00:00",
+  "started_utc": "2026-12-28T08:04:08.300899+00:00",
   "counts_partial": false,
   "fetched": 399,
   "added": 0,
@@ -18,9 +18,9 @@
   "completed": 0,
   "uploaded": 0,
   "deleted": 0,
-  "duration_seconds": 15.27,
+  "duration_seconds": 18.2,
   "event": "schedule",
-  "run_url": "https://github.com/Chomusuk33/knowledge-sync-engine/actions/runs/52073123111",
+  "run_url": "https://github.com/Chomusuk33/knowledge-sync-engine/actions/runs/52253078784",
   "run_attempt": 1,
-  "published_utc": "2026-12-27T07:09:46.551679+00:00"
+  "published_utc": "2026-12-28T08:04:26.733929+00:00"
 }
